@@ -1,7 +1,7 @@
 <h1 align="center">Daniel Drynov</h1>
-<p align="center"><b>Technical Delivery / Project Manager who ships.</b></p>
+<p align="center"><b>Technical Delivery / Project Manager</b></p>
 <p align="center">
-  6+ years in IT delivery · ex-fullstack engineer · builds AI tooling to run delivery better.
+  8+ years in IT delivery · ex-fullstack engineer · builds AI tooling to run delivery better.
 </p>
 
 ---

@@ -7,10 +7,9 @@
 ---
 
 I run software delivery end to end — from presale and discovery through scoping, estimation,
-execution and launch — and I keep a technical hand in the code. I've led **5–7 parallel projects**
-with **teams up to 45 people**, on budgets in the **$50K–$250K** range, holding estimate accuracy
-around **80%** on 6–12 month engagements. Domains: **fintech, blockchain/crypto, gaming & iGaming,
-e-commerce**.
+execution and launch — and I keep a technical hand in the code. Over **8+ years** I've led **3–5
+concurrent projects** and **25–40-person cross-functional teams**, with reliable estimation
+(**~80%**) and on-time, on-budget delivery. Domains: **gaming & iGaming, fintech, e-commerce**.
 
 I don't just *use* AI — I **build working tools with it**: small agents and automations that take
 real work off a delivery team (status reporting, estimate prep, project-health dashboards). And I
@@ -19,13 +18,22 @@ ship my own products, code to store.
 ### What I do
 
 - **Delivery & program management** — Agile/Scrum, stakeholder management, risk, budget, SDLC.
-  *Past results:* on-time delivery **60% → 85%** in one quarter, bug reports **−40%**, project
-  margin **+7 pts**, **$2M** investment raised to scale a team.
+  *Past results:* project margin **25% → 32%**, **$2M** investment secured (+30% team), client
+  conversions **+18%**, player retention **+15%**; rolled out company-wide PM processes &
+  documentation standards.
 - **Data-driven delivery** — Jira + Looker/Sheets dashboards (work-type mix, dev load, hours,
   context-switching) wired to Slack via **n8n**; cadence built on blocker-first standups, auto
   digests, and retros driven by the dashboards — not vibes.
 - **Hands-on shipping** — I build and release products myself: React/TypeScript, Node, Firebase,
   Capacitor (iOS + Android), CI/CD on GitHub Actions, App Store Connect + Google Play.
+
+### Experience
+
+- **Senior Delivery Manager** · Digis *(contract)* · 2025–2026
+- **Middle Delivery Manager** · NuxGame *(contract)* · 2023–2025
+- **Delivery / Project Manager** · Topdevs · 2020–2023
+- **Project Manager → Full-Stack Developer** · BWS · 2018–2020
+- **M.Sc. Computer Science** · Zaporizhzhia Polytechnic National University
 
 ### Selected work — products I built and shipped
 
@@ -49,10 +57,10 @@ public, genericized version of that system lives here:
 ### Toolbox
 
 `Jira` · `Confluence` · `Asana` · `ClickUp` · `Miro` · `n8n` · `Looker / Sheets` · `Slack` ·
-`GitHub Actions` · `Scrum (PSM I)`
+`GitHub Actions` · `Scrum (PSM I · PAL I)`
 
 ### Let's talk
 
 - 💼 **LinkedIn:** [in/danila-drynov](https://www.linkedin.com/in/danila-drynov)
 
-<sub>Senior Project / Delivery Manager · Ukraine · 🇺🇦 UA (C2) · 🇬🇧 EN (C1)</sub>
+<sub>Senior Delivery Manager · Kyiv, Ukraine · open to remote · 🇺🇦 UA (C2) · 🇬🇧 EN (C1)</sub>

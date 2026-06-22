@@ -29,10 +29,16 @@ ship my own products, code to store.
 
 ### Selected work — products I built and shipped
 
-| Product | What it is | Live |
+Each link goes to a **case study**: the problem, the tech stack *and why exactly that*, the core
+features, the monetization strategy, and what's designed for the future — i.e. how I think about a
+product as an architect, an engineer, a product owner **and** a marketer.
+
+| Product | What it is | Links |
 |---|---|---|
-| **CalorieSnap** | AI food scanner — photograph a meal, get nutrition. React PWA + Claude + Firebase, on iOS & Android. | [caloriesnapapp.web.app](https://caloriesnapapp.web.app) |
-| **FinPOS** | Privacy-first spending tracker for Android — reads bank notifications on-device, zero network. | [store & privacy](https://drdanila.github.io/finpos-store/) |
+| **CalorieSnap** | AI food scanner — photograph a meal, get nutrition. React PWA + Claude + Firebase on iOS & Android, with a B2B2C coach portal. | [live](https://caloriesnapapp.web.app) · [**case study →**](projects/caloriesnap.md) |
+| **FinPOS** | Privacy-first spending tracker — reads bank notifications on-device, zero network (no `INTERNET` permission). | [store & privacy](https://drdanila.github.io/finpos-store/) · [**case study →**](projects/finpos.md) |
+
+→ all write-ups: [**Case studies**](projects/)
 
 ### How I run delivery
 
